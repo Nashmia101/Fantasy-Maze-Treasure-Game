@@ -31,21 +31,22 @@ Two treasure-storage strategies, both built on top of the value-to-weight ratio 
 
 ## Project Structure
 
+```
 .
-├── algorithms/ # quicksort, mergesort, binary_search (provided)
-├── data_structures/ # BST, MaxHeap, LinkedList, HashTable, etc. (provided)
+├── algorithms/              # quicksort, mergesort, binary_search (provided)
+├── data_structures/         # BST, MaxHeap, LinkedList, HashTable, etc. (provided)
 ├── ed_utils/
-│ └── decorators.py # test-weighting/visibility decorators (provided)
-├── mazes/ # sample .txt maze files
-├── tests/ # unittest suite (test_clone, test_task1-3)
-├── betterbst.py # Task 1
-├── hollows.py # Task 2
-├── maze.py # Task 3
-├── treasure.py # Treasure class + random treasure generator (provided)
-├── config.py # Tile/direction enums (provided)
-├── random_gen.py # seeded LCG random generator (provided)
-└── run_tests.py # test runner, filterable by task number
-
+│   └── decorators.py        # test-weighting/visibility decorators (provided)
+├── mazes/                   # sample .txt maze files
+├── tests/                   # unittest suite (test_clone, test_task1-3)
+├── betterbst.py              # Task 1
+├── hollows.py                 # Task 2
+├── maze.py                     # Task 3
+├── treasure.py                  # Treasure class + random treasure generator (provided)
+├── config.py                     # Tile/direction enums (provided)
+├── random_gen.py                  # seeded LCG random generator (provided)
+└── run_tests.py                    # test runner, filterable by task number
+```
 
 ## Running Tests
 
